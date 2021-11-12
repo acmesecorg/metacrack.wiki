@@ -4,6 +4,8 @@ Add contents of files to a data catalog.
 
 `meta catalog values.txt d:\data` 
 
+Adds the first column of data (after the email identifier) to the default catalog located in the `d:\data` folder.
+
 ## Parameters
 
 | Command | Description |
