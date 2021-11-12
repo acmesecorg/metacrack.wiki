@@ -2,7 +2,7 @@ Add contents of files to a data catalog.
 
 ## Usage
 
-`meta catalog values.txt d:data` 
+`meta catalog values.txt d:\data` 
 
 ## Parameters
 
